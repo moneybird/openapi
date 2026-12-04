@@ -15,7 +15,7 @@
 | administration_details_edited | Administration changed |
 | administration_id_verified_for_banking_authorization_requirement_activated | New payment rights activated |
 | administration_moneybird_banking_requested | Requested Moneybird Business Account |
-| administration_moneybird_banking_tax_information_sent | Moneybird Business Account `chamber_of_commerce_abbreviation_term` and tax authority information sent |
+| administration_moneybird_banking_tax_information_sent | Moneybird Business Account CoC and tax authority information sent |
 | administration_moneybird_payments_activated | Moneybird Online Payment Methods activated |
 | administration_payments_without_proof_activated | Activated payments without proof |
 | administration_payments_without_proof_deactivated | Deactivated payments without proof |
@@ -230,7 +230,6 @@
 | sales_invoice_unpaused | Processing of invoice has been resumed |
 | sales_invoice_updated | Invoice updated |
 | send_payment_unsuccessful_email | Email after a failed payment sent |
-| sepa_direct_debit_limit_updated | Monthly direct debit limit was adjusted |
 | subgoal_assigned | Step assigned |
 | subgoal_completed | Step completed |
 | subgoal_uncompleted | Step not completed |
